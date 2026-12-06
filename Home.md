@@ -1,1 +1,1 @@
-Welcome to the tuan-ying-shi wiki!
+[更新日志 (Changelog)](./更新日志-(Changelog))
